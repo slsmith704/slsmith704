@@ -1,13 +1,16 @@
+Markdown
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,50:0055CC,100:0077FF&height=180&section=header&text=Shon-Nathaniel%20%22Greyson%22%20Smith&fontSize=34&fontColor=F5C518&fontAlignY=38&desc=IT%20Systems%20Administration%20%7C%20Cloud%20%26%20Network%20Operations&descAlignY=60&descColor=FFFFFF" width="100%" />
+<img src="https://github.com/slsmith704.png" width="150" style="border-radius:50%;border:4px solid #0077FF"/>
 
-<img src="https://github.com/slsmith704.png" width="145" style="border-radius:50%;border:4px solid #0077FF"/>
+# Shon-Nathaniel "Greyson" Smith
 
-### *Agile troubleshooting like Nightwing. Silent precision like Orphan.*
+**IT Systems Administration (ITSA) Student | Cloud & Network Operations**
+
+*Yes, the name is actually Greyson. No, I do not fight crime in Bludhaven on weeknights—just DNS errors.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-%40slsmith704-111111?style=for-the-badge&logo=github&logoColor=0077FF)](https://github.com/slsmith704)
-[![Email](https://img.shields.io/badge/Email-greyson.cox704%40gmail.com-0077FF?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:greyson.cox704@gmail.com)
+[![Email](https://img.shields.io/badge/Bat--Signal-greyson.cox704%40gmail.com-0077FF?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:greyson.cox704@gmail.com)
 [![AWS](https://img.shields.io/badge/AWS-Cloud_Practitioner-111111?style=for-the-badge&logo=amazonaws&logoColor=F5C518)](#certifications--milestones)
 
 </div>
@@ -16,35 +19,36 @@
 
 ## About Me
 
-IT Systems Administration (ITSA) student focused on **networking, operating systems, cloud infrastructure, and PowerShell automation**. Whether diagnosing network bottlenecks, hardening Windows environments, or scripting automated system reports, I build clean, resilient, and well-documented solutions.
+IT Systems Administration student focused on **networking, operating systems, cloud infrastructure, and PowerShell automation**. I approach infrastructure like a Bat-Family patrol: **agile troubleshooting like Nightwing, silent efficiency like Orphan**, and zero tolerance for unpatched servers.
 
-When I am off the terminal, I am reading DC Comics (Bludhaven over Gotham) or customizing my Linux and Windows setups.
+Whether I am diagnosing packet loss, locking down Windows environments, or writing PowerShell scripts so I never have to click through the same GUI twice, my goal is clean, resilient, and well-documented systems. 
+
+When I am off the clock, I am reading DC Comics, optimizing my Linux setup, or explaining to people that Cassandra Cain is the best fighter in Gotham.
 
 ---
 
-## Tech Stack & Utility Belt
-
-<div align="left">
+## The Utility Belt (Tech Stack)
 
 **Operating Systems & Cloud**  
 ![Windows 10/11](https://img.shields.io/badge/Windows_10%2F11-0077FF?style=for-the-badge&logo=windows&logoColor=FFFFFF)
 ![Windows Server](https://img.shields.io/badge/Windows_Server-111111?style=for-the-badge&logo=windows&logoColor=0077FF)
-![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=F5C518)
+![Linux](https://img.shields.io/badge/Linux_(Oracle_Approved)-111111?style=for-the-badge&logo=linux&logoColor=F5C518)
 ![AWS](https://img.shields.io/badge/AWS_Cloud-0077FF?style=for-the-badge&logo=amazonaws&logoColor=F5C518)
 
-**Scripting, Networking & Tools**  
+**Scripting, Networking & Field Gear**  
 ![PowerShell](https://img.shields.io/badge/PowerShell-0077FF?style=for-the-badge&logo=powershell&logoColor=FFFFFF)
 ![Bash](https://img.shields.io/badge/Bash-111111?style=for-the-badge&logo=gnubash&logoColor=F5C518)
 ![Networking](https://img.shields.io/badge/TCP%2FIP_%26_RDP-0055CC?style=for-the-badge&logo=cisco&logoColor=FFFFFF)
 ![Git](https://img.shields.io/badge/Git_%26_GitHub-111111?style=for-the-badge&logo=git&logoColor=0077FF)
 
-</div>
-
 ---
 
-## GitHub Activity & Stats
+## Batcomputer Telemetry (GitHub Stats)
 
+<div align="center">
 
+<img src="https://github-readme-stats.vercel.app/api?username=slsmith704&show_icons=true&bg_color=111111&title_color=0077FF&icon_color=F5C518&text_color=FFFFFF&border_color=0077FF" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=slsmith704&layout=compact&bg_color=111111&title_color=0077FF&text_color=FFFFFF&border_color=F5C518" height="165" />
 
 </div>
 
@@ -54,26 +58,26 @@ When I am off the terminal, I am reading DC Comics (Bludhaven over Gotham) or cu
 
 | Credential / Milestone | Focus Area | Status |
 | :--- | :--- | :--- |
-| **AWS Certified Cloud Practitioner** | Cloud architecture, IAM, core AWS services, and practical lab exercises | ![Completed](https://img.shields.io/badge/STATUS-COMPLETED-0077FF?style=flat-square) |
+| **AWS Certified Cloud Practitioner** | Cloud architecture, IAM, core AWS services, and operating above the Gotham skyline | ![Completed](https://img.shields.io/badge/MISSION_COMPLETE-0077FF?style=flat-square) |
 
 ---
 
-## Course Portfolio & Field Labs
+## Case Files & Field Labs
 
 <details open>
-<summary><strong>Course 1: Networking I & Systems Fundamentals</strong></summary>
+<summary><strong>Course 1: Networking I & Systems Fundamentals (Bludhaven Precinct)</strong></summary>
 
 <br/>
 
-| Lab / Project | Description | Status |
+| Case File / Lab | Field Report | Status |
 | :--- | :--- | :--- |
-| **Network Troubleshooting** | Diagnosed and resolved multi-layer network communication and connectivity issues | ![Complete](https://img.shields.io/badge/COMPLETE-0077FF?style=flat-square) |
-| **Network Analysis** | Evaluated network throughput, latency, and discovered active endpoints across a subnet | ![Complete](https://img.shields.io/badge/COMPLETE-0077FF?style=flat-square) |
-| **Remote Desktop & System Access** | Configured secure RDP access and remote administration across Windows environments | ![Complete](https://img.shields.io/badge/COMPLETE-0077FF?style=flat-square) |
-| **PowerShell Reporting Script** | Built a Windows PowerShell automation script to generate system diagnostic reports | ![Complete](https://img.shields.io/badge/COMPLETE-0077FF?style=flat-square) |
-| **Domain & Network Print Services** | Configured local printers and deployed shared print queues across workgroups and domains | ![Complete](https://img.shields.io/badge/COMPLETE-0077FF?style=flat-square) |
-| **Windows 10 Clean Deployment** | Executed clean OS installation, partitioning, and local user profile provisioning | ![Complete](https://img.shields.io/badge/COMPLETE-0077FF?style=flat-square) |
-| **OS Administration & Recovery Tools** | Utilized Task Manager, CLI utilities, and Windows File History for system maintenance | ![Complete](https://img.shields.io/badge/COMPLETE-0077FF?style=flat-square) |
+| **Network Troubleshooting** | Tracked down and neutralized multi-layer connectivity issues (it is always DNS) | ![Complete](https://img.shields.io/badge/CASE_CLOSED-0077FF?style=flat-square) |
+| **Network Analysis** | Evaluated throughput, latency, and mapped active endpoints across a subnet like Oracle on comms | ![Complete](https://img.shields.io/badge/CASE_CLOSED-0077FF?style=flat-square) |
+| **Remote Desktop & System Access** | Configured secure RDP tunnels and remote administration across Windows targets | ![Complete](https://img.shields.io/badge/CASE_CLOSED-0077FF?style=flat-square) |
+| **PowerShell Reporting Script** | Automated Windows system diagnostic reports so manual checks become obsolete | ![Complete](https://img.shields.io/badge/CASE_CLOSED-0077FF?style=flat-square) |
+| **Domain & Network Print Services** | Configured local printers and deployed shared domain queues (the true final boss of IT) | ![Complete](https://img.shields.io/badge/CASE_CLOSED-0077FF?style=flat-square) |
+| **Windows 10 Clean Deployment** | Executed clean OS installation, partitioning, and user profile provisioning from scratch | ![Complete](https://img.shields.io/badge/CASE_CLOSED-0077FF?style=flat-square) |
+| **OS Administration & Recovery Tools** | Used Task Manager, CLI utilities, and Windows File History for system triage and recovery | ![Complete](https://img.shields.io/badge/CASE_CLOSED-0077FF?style=flat-square) |
 
 </details>
 
@@ -82,7 +86,7 @@ When I am off the terminal, I am reading DC Comics (Bludhaven over Gotham) or cu
 
 <br/>
 
-![In Progress](https://img.shields.io/badge/STATUS-IN_PROGRESS-111111?style=flat-square&logoColor=F5C518) *Labs and documentation incoming.*
+![In Progress](https://img.shields.io/badge/STATUS-IN_TRAINING-111111?style=flat-square) *Field reports incoming.*
 
 </details>
 
@@ -91,7 +95,7 @@ When I am off the terminal, I am reading DC Comics (Bludhaven over Gotham) or cu
 
 <br/>
 
-![In Progress](https://img.shields.io/badge/STATUS-IN_PROGRESS-111111?style=flat-square&logoColor=F5C518) *Labs and documentation incoming.*
+![In Progress](https://img.shields.io/badge/STATUS-IN_TRAINING-111111?style=flat-square) *Field reports incoming.*
 
 </details>
 
@@ -100,7 +104,7 @@ When I am off the terminal, I am reading DC Comics (Bludhaven over Gotham) or cu
 
 <br/>
 
-![In Progress](https://img.shields.io/badge/STATUS-IN_PROGRESS-111111?style=flat-square&logoColor=F5C518) *Labs and documentation incoming.*
+![In Progress](https://img.shields.io/badge/STATUS-IN_TRAINING-111111?style=flat-square) *Field reports incoming.*
 
 </details>
 
@@ -109,7 +113,7 @@ When I am off the terminal, I am reading DC Comics (Bludhaven over Gotham) or cu
 
 <br/>
 
-![In Progress](https://img.shields.io/badge/STATUS-IN_PROGRESS-111111?style=flat-square&logoColor=F5C518) *Labs and documentation incoming.*
+![In Progress](https://img.shields.io/badge/STATUS-IN_TRAINING-111111?style=flat-square) *Field reports incoming.*
 
 </details>
 
@@ -117,6 +121,18 @@ When I am off the terminal, I am reading DC Comics (Bludhaven over Gotham) or cu
 <summary><strong>Course 6: Networking & Security I</strong></summary>
 
 <br/>
+
+![In Progress](https://img.shields.io/badge/STATUS-IN_TRAINING-111111?style=flat-square) *Field reports incoming.*
+
+</details>
+
+---
+
+<div align="center">
+
+*Preparedness beats brute force—even without a billionaire's server budget.*
+
+</div>
 
 ![In Progress](https://img.shields.io/badge/STATUS-IN_PROGRESS-111111?style=flat-square&logoColor=F5C518) *Labs and documentation incoming.*
 
