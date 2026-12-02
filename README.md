@@ -44,7 +44,7 @@ When I am off the clock, I am reading DC Comics, optimizing my Linux setup, or e
 ## Batcomputer Telemetry (GitHub Stats)
 
 <div align="center">
-![Orphan and Nightwing](assets/banner.png)
+
 <img src="https://github-readme-stats.vercel.app/api?username=slsmith704&show_icons=true&bg_color=111111&title_color=0077FF&icon_color=F5C518&text_color=FFFFFF&border_color=0077FF" height="165" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=slsmith704&layout=compact&bg_color=111111&title_color=0077FF&text_color=FFFFFF&border_color=F5C518" height="165" />
 
