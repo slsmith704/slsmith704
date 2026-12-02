@@ -124,4 +124,4 @@ When I am off the terminal, I am reading DC Comics (Bludhaven over Gotham) or cu
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077FF,50:0055CC,100:111111&height=100&section=footer" width="100%" />
+
