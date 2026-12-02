@@ -1,10 +1,12 @@
-![Profile Avatar](https://github.com/slsmith704.png)
+<div align="center">
+
+<img src="https://github.com/slsmith704.png" width="150" style="border-radius:50%;border:4px solid #0077FF"/>
 
 # Shon-Nathaniel "Greyson" Smith
 
 **IT Systems Administration (ITSA) Student | Cloud & Network Operations**
 
-*Yes, the name is actually Greyson. No, I do not fight crime in Bludhaven on weeknights. Just DNS errors.*
+*Yes, the name is actually Greyson. No, I do not fight crime in Bludhaven on weeknights—just DNS errors.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-%40slsmith704-111111?style=for-the-badge&logo=github&logoColor=0077FF)](https://github.com/slsmith704)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077FF?style=for-the-badge&logo=linkedin&logoColor=FFFFFF)](https://www.linkedin.com/in/shon-nathaniel-smith-0822b1196/)
