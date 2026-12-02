@@ -17,7 +17,7 @@ Markdown
 
 ---
 
-## ⚡ About Me
+##  About Me
 
 IT Systems Administration student focused on **networking, operating systems, cloud infrastructure, and automation**. Whether I'm diagnosing network bottlenecks, hardening Windows environments, or scripting system reports in PowerShell, I aim for clean, resilient, and well-documented solutions.
 
@@ -25,7 +25,7 @@ When I'm off the terminal, I'm usually reading DC Comics (Blüdhaven > Gotham) o
 
 ---
 
-## 🛠️ Tech Stack & Utility Belt
+##  Tech Stack & Utility Belt
 
 * **Operating Systems:** Windows 10/11, Windows Server, Linux
 * **Networking & Remote Ops:** TCP/IP, Network Analysis & Troubleshooting, RDP, Domain & Print Services
@@ -34,13 +34,13 @@ When I'm off the terminal, I'm usually reading DC Comics (Blüdhaven > Gotham) o
 
 ---
 
-## 🏆 Certifications & Milestones
+##  Certifications & Milestones
 
 * **AWS Certified Cloud Practitioner** — *Completed practical cloud infrastructure & core service exercises*
 
 ---
 
-## 📂 Course Portfolio & Field Labs
+##  Course Portfolio & Field Labs
 
 <details open>
 <summary><strong>Course 1: Networking I & Systems Fundamentals</strong></summary>
