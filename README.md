@@ -41,15 +41,18 @@ When I am off the clock, I am reading DC Comics, optimizing my Linux setup, or e
 
 ---
 
-## Batcomputer Telemetry (GitHub Stats)
-
-<div align="center">
-
 ## Batcomputer Telemetry
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=slsmith704&show_icons=true&bg_color=111111&title_color=0077FF&icon_color=F5C518&text_color=FFFFFF&border_color=0077FF)
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=slsmith704&layout=compact&bg_color=111111&title_color=0077FF&text_color=FFFFFF&border_color=F5C518)
+> **ORACLE_NET // NODE: BLUDHAVEN-01**  
+> **SYS_ADMIN:** `slsmith704` (Greyson) | **CLEARANCE:** `BAT-FAMILY_OPS`
 
+| System Module | Protocol / Stack | Status |
+| :--- | :--- | :--- |
+| **Comms & Subnet Recon** | TCP/IP, DNS, Packet Analysis, RDP | ![Online](https://img.shields.io/badge/LINK_ACTIVE-0077FF?style=flat-square) |
+| **Field Automation** | PowerShell, Bash, CLI Diagnostics | ![Online](https://img.shields.io/badge/SCRIPTS_ARMED-0077FF?style=flat-square) |
+| **OS Hardening & Recovery** | Windows 10/11, Windows Server, Linux | ![Online](https://img.shields.io/badge/PERIMETER_SECURE-111111?style=flat-square) |
+| **Cloud Uplink** | AWS IAM, EC2, Core Cloud Services | ![Online](https://img.shields.io/badge/UPLINK_READY-111111?style=flat-square) |
+| **Print Spooler Daemon** | Domain & Network Print Queues | ![Warning](https://img.shields.io/badge/WATCHING_CLOSELY-F5C518?style=flat-square) |
 </div>
 
 ---
