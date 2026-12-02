@@ -19,9 +19,7 @@ Markdown
 
 ## About Me
 
-IT Systems Administration student focused on **networking, operating systems, cloud infrastructure, and PowerShell automation**. I approach infrastructure like a Bat-Family patrol: **agile troubleshooting like Nightwing, silent efficiency like Orphan**, and zero tolerance for unpatched servers.
-
-Whether I am diagnosing packet loss, locking down Windows environments, or writing PowerShell scripts so I never have to click through the same GUI twice, my goal is clean, resilient, and well-documented systems. 
+Dependable IT Systems Administration (ITSA) student with a solid foundation in computer hardware, Windows and Linux administration, and multi-layer network troubleshooting. Experienced in diagnosing connectivity bottlenecks, configuring RDP and domain print services, and automating system diagnostics with PowerShell—with AWS Cloud Practitioner fundamentals under my belt. I bring Nightwing-level agility to fast-paced help desk triage and Orphan-level precision to system documentation, keeping daily operations running smoothly (even when the issue inevitably turns out to be DNS).
 
 When I am off the clock, I am reading DC Comics, optimizing my Linux setup, or explaining to people that Cassandra Cain is the best fighter in Gotham.
 
