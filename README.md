@@ -1,4 +1,3 @@
-Markdown
 <div align="center">
 
 <img src="https://github.com/slsmith704.png" width="150" style="border-radius:50%;border:4px solid #0077FF"/>
@@ -7,7 +6,7 @@ Markdown
 
 **IT Systems Administration (ITSA) Student | Cloud & Network Operations**
 
-*Yes, the name is actually Greyson. No, I do not fight crime in Bludhaven on weeknights—just DNS errors.*
+*Yes, the name is actually Greyson. No, I do not fight crime in Bludhaven on weeknights. Just DNS errors.*
 
 [![GitHub](https://img.shields.io/badge/GitHub-%40slsmith704-111111?style=for-the-badge&logo=github&logoColor=0077FF)](https://github.com/slsmith704)
 [![Email](https://img.shields.io/badge/Bat--Signal-greyson.cox704%40gmail.com-0077FF?style=for-the-badge&logo=gmail&logoColor=FFFFFF)](mailto:greyson.cox704@gmail.com)
@@ -19,13 +18,15 @@ Markdown
 
 ## About Me
 
-Dependable IT Systems Administration (ITSA) student with a solid foundation in computer hardware, Windows and Linux administration, and multi-layer network troubleshooting. Experienced in diagnosing connectivity bottlenecks, configuring RDP and domain print services, and automating system diagnostics with PowerShell—with AWS Cloud Practitioner fundamentals under my belt. I bring Nightwing-level agility to fast-paced help desk triage and Orphan-level precision to system documentation, keeping daily operations running smoothly (even when the issue inevitably turns out to be DNS).
+I am an IT Systems Administration student focused on networking, Windows and Linux administration, cloud fundamentals, and PowerShell scripting. Most of my time goes into figuring out why networks break, setting up RDP and domain print services, and writing scripts so I do not have to click through the same menus twice. 
 
-When I am off the clock, I am reading DC Comics, optimizing my Linux setup, or explaining to people that Cassandra Cain is the best fighter in Gotham.
+I try to handle support tickets the same way the Bat-Family handles patrol: fast on my feet like Nightwing, quiet and thorough like Orphan, and always assuming the problem is DNS until proven otherwise.
+
+When I am not in a terminal, I am usually catching up on DC Comics, tweaking my Linux setup, or reminding people that Cassandra Cain is easily the best fighter in Gotham.
 
 ---
 
-## The Utility Belt (Tech Stack)
+## The Utility Belt
 
 **Operating Systems & Cloud**  
 ![Windows 10/11](https://img.shields.io/badge/Windows_10%2F11-0077FF?style=for-the-badge&logo=windows&logoColor=FFFFFF)
@@ -41,7 +42,7 @@ When I am off the clock, I am reading DC Comics, optimizing my Linux setup, or e
 
 ---
 
-## Batcomputer Telemetry (GitHub Stats)
+## Batcomputer Telemetry
 
 <div align="center">
 
@@ -56,7 +57,7 @@ When I am off the clock, I am reading DC Comics, optimizing my Linux setup, or e
 
 | Credential / Milestone | Focus Area | Status |
 | :--- | :--- | :--- |
-| **AWS Certified Cloud Practitioner** | Cloud architecture, IAM, core AWS services, and operating above the Gotham skyline | ![Completed](https://img.shields.io/badge/MISSION_COMPLETE-0077FF?style=flat-square) |
+| **AWS Certified Cloud Practitioner** | Cloud architecture, IAM, core AWS services, and hands-on lab work | ![Completed](https://img.shields.io/badge/MISSION_COMPLETE-0077FF?style=flat-square) |
 
 ---
 
@@ -67,75 +68,9 @@ When I am off the clock, I am reading DC Comics, optimizing my Linux setup, or e
 
 <br/>
 
-| Case File / Lab | Field Report | Status |
+| Case File / Lab | What I Did | Status |
 | :--- | :--- | :--- |
-| **Network Troubleshooting** | Tracked down and neutralized multi-layer connectivity issues (it is always DNS) | ![Complete](https://img.shields.io/badge/CASE_CLOSED-0077FF?style=flat-square) |
-| **Network Analysis** | Evaluated throughput, latency, and mapped active endpoints across a subnet like Oracle on comms | ![Complete](https://img.shields.io/badge/CASE_CLOSED-0077FF?style=flat-square) |
-| **Remote Desktop & System Access** | Configured secure RDP tunnels and remote administration across Windows targets | ![Complete](https://img.shields.io/badge/CASE_CLOSED-0077FF?style=flat-square) |
-| **PowerShell Reporting Script** | Automated Windows system diagnostic reports so manual checks become obsolete | ![Complete](https://img.shields.io/badge/CASE_CLOSED-0077FF?style=flat-square) |
-| **Domain & Network Print Services** | Configured local printers and deployed shared domain queues (the true final boss of IT) | ![Complete](https://img.shields.io/badge/CASE_CLOSED-0077FF?style=flat-square) |
-| **Windows 10 Clean Deployment** | Executed clean OS installation, partitioning, and user profile provisioning from scratch | ![Complete](https://img.shields.io/badge/CASE_CLOSED-0077FF?style=flat-square) |
-| **OS Administration & Recovery Tools** | Used Task Manager, CLI utilities, and Windows File History for system triage and recovery | ![Complete](https://img.shields.io/badge/CASE_CLOSED-0077FF?style=flat-square) |
-
-</details>
-
-<details>
-<summary><strong>Course 2: Computer & Security Essentials</strong></summary>
-
-<br/>
-
-![In Progress](https://img.shields.io/badge/STATUS-IN_TRAINING-111111?style=flat-square) *Field reports incoming.*
-
-</details>
-
-<details>
-<summary><strong>Course 3: Operating Systems I</strong></summary>
-
-<br/>
-
-![In Progress](https://img.shields.io/badge/STATUS-IN_TRAINING-111111?style=flat-square) *Field reports incoming.*
-
-</details>
-
-<details>
-<summary><strong>Course 4: Security I</strong></summary>
-
-<br/>
-
-![In Progress](https://img.shields.io/badge/STATUS-IN_TRAINING-111111?style=flat-square) *Field reports incoming.*
-
-</details>
-
-<details>
-<summary><strong>Course 5: Server I</strong></summary>
-
-<br/>
-
-![In Progress](https://img.shields.io/badge/STATUS-IN_TRAINING-111111?style=flat-square) *Field reports incoming.*
-
-</details>
-
-<details>
-<summary><strong>Course 6: Networking & Security I</strong></summary>
-
-<br/>
-
-![In Progress](https://img.shields.io/badge/STATUS-IN_TRAINING-111111?style=flat-square) *Field reports incoming.*
-
-</details>
-
----
-
-<div align="center">
-
-*Preparedness beats brute force—even without a billionaire's server budget.*
-
-</div>
-
-![In Progress](https://img.shields.io/badge/STATUS-IN_PROGRESS-111111?style=flat-square&logoColor=F5C518) *Labs and documentation incoming.*
-
-</details>
-
-<br/>
-
-
+| **Network Troubleshooting** | Tracked down and fixed broken network connections (yes, it was DNS) | ![Complete](https://img.shields.io/badge/CASE_CLOSED-0077FF?style=flat-square) |
+| **Network Analysis** | Checked speeds, tested latency, and mapped out devices on a subnet | ![Complete](https://img.shields.io/badge/CASE_CLOSED-0077FF?style=flat-square) |
+| **Remote Desktop & System Access** | Set up secure RDP connections to manage Windows machines remotely | ![Complete](https://img.shields.io/badge/CASE_CLOSED-0077FF?style=flat-square) |
+| **PowerShell
