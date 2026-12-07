@@ -13,6 +13,8 @@
 [![Email](https://img.shields.io/badge/Bat--Signal-Shonnathaniel%40gmail.com-111111?style=for-the-badge&logo=gmail&logoColor=F5C518)](mailto:Shonnathaniel@gmail.com)
 [![AWS](https://img.shields.io/badge/AWS-Cloud_Practitioner-0077FF?style=for-the-badge&logo=amazonaws&logoColor=F5C518)](#certifications-and-milestones)
 
+</div>
+
 ---
 
 ## About Me
@@ -63,19 +65,19 @@ When I am not in a terminal, I am usually catching up on DC Comics, tweaking my 
 
 ### Team Leader | Florida Tile (Lawrenceburg, KY)
 *September 2023 – Present*
-* Coordinate daily production operations, team assignments, workflow priorities, and quality standards across shifts.
-* Coach and mentor team members to close skill gaps and keep cross-department communication moving smoothly.
+- Coordinate daily production operations, team assignments, workflow priorities, and quality standards across shifts.
+- Coach and mentor team members to close skill gaps and keep cross-department communication moving smoothly.
 
 ### Maintenance Technician | FedEx (Frankfort, KY)
 *September 2020 – August 2023*
-* Diagnosed, repaired, and maintained electrical and mechanical facility systems to minimize operational downtime.
-* Performed root-cause troubleshooting, component replacements, and OSHA-compliant safety and readiness inspections.
+- Diagnosed, repaired, and maintained electrical and mechanical facility systems to minimize operational downtime.
+- Performed root-cause troubleshooting, component replacements, and OSHA-compliant safety and readiness inspections.
 
 ### Electronic Systems Repair Technician | United States Army
 *September 2015 – September 2020*
-* Troubleshot, tested, and repaired complex electronic and electrical systems, wiring, antennas, and hardware components.
-* Ran fiber-optic cable testing and fault isolation using time-domain reflectometers (TDR), ohmmeters, and ammeters.
-* Interpreted technical manuals and schematics, managed critical spare parts inventory, and documented repairs and inspections.
+- Troubleshot, tested, and repaired complex electronic and electrical systems, wiring, antennas, and hardware components.
+- Ran fiber-optic cable testing and fault isolation using time-domain reflectometers (TDR), ohmmeters, and ammeters.
+- Interpreted technical manuals and schematics, managed critical spare parts inventory, and documented repairs and inspections.
 
 ---
 
@@ -83,12 +85,12 @@ When I am not in a terminal, I am usually catching up on DC Comics, tweaking my 
 
 | Credential or Milestone | Focus Area | Verification |
 | :--- | :--- | :--- |
-| **AWS Certified Cloud Practitioner** | Cloud architecture, IAM, core AWS services, and hands-on lab work | ![Completed](https://img.shields.io/badge/MISSION_COMPLETE-0077FF?style=flat-square) |
-| **Computer Academy (ITSA)** | Networking, Windows/Linux administration, security, and server operations | ![In Progress](https://img.shields.io/badge/IN_PROGRESS-111111?style=flat-square) |
-| **Microsoft Learn: Introduction to AI speech concepts** | Cloud / Windows & Systems Administration | [![Verify](https://img.shields.io/badge/MS_LEARN_BADGE-0077FF?style=flat-square&logo=microsoft&logoColor=F5C518)](https://learn.microsoft.com/api/achievements/share/en-us/GreysonCox-8802/YKZ9QCGR?sharingId=D8894C5D4667D7F2) |
-| **Microsoft Learn: Introduction to natural language processing concepts** | Cloud / Windows & Systems Administration | [![Verify](https://img.shields.io/badge/MS_LEARN_BADGE-0077FF?style=flat-square&logo=microsoft&logoColor=F5C518)](https://learn.microsoft.com/api/achievements/share/en-us/GreysonCox-8802/PCDRS2T4?sharingId=D8894C5D4667D7F2) |
-| **Microsoft Learn: Introduction to generative AI and agents** | Cloud / Windows & Systems Administration | [![Verify](https://img.shields.io/badge/MS_LEARN_BADGE-0077FF?style=flat-square&logo=microsoft&logoColor=F5C518)](https://learn.microsoft.com/api/achievements/share/en-us/GreysonCox-8802/J8LVCZ4T?sharingId=D8894C5D4667D7F2) |
-| **Microsoft Learn: Introduction to AI concepts** | Cloud / Windows & Systems Administration | [![Verify](https://img.shields.io/badge/MS_LEARN_BADGE-0077FF?style=flat-square&logo=microsoft&logoColor=F5C518)](https://learn.microsoft.com/api/achievements/share/en-us/GreysonCox-8802/B3SZGT7D?sharingId=D8894C5D4667D7F2) |
+| **AWS Certified Cloud Practitioner** | Cloud architecture, IAM, core AWS services, and hands-on lab work | ![Completed](https://img.shields.io/badge/MISSION_COMPLETE-0077FF?style=for-the-badge) |
+| **Computer Academy (ITSA)** | Networking, Windows/Linux administration, security, and server operations | ![In Progress](https://img.shields.io/badge/IN_PROGRESS-111111?style=for-the-badge) |
+| **Microsoft Learn: Introduction to AI speech concepts** | Speech recognition, synthesis, and Azure AI speech services | [![View Badge](https://img.shields.io/badge/VIEW_BADGE_%E2%86%97-0077FF?style=for-the-badge&logo=microsoft&logoColor=F5C518)](https://learn.microsoft.com/api/achievements/share/en-us/GreysonCox-8802/YKZ9QCGR?sharingId=D8894C5D4667D7F2) |
+| **Microsoft Learn: Introduction to natural language processing concepts** | Text analysis, tokenization, sentiment, and NLP fundamentals | [![View Badge](https://img.shields.io/badge/VIEW_BADGE_%E2%86%97-0077FF?style=for-the-badge&logo=microsoft&logoColor=F5C518)](https://learn.microsoft.com/api/achievements/share/en-us/GreysonCox-8802/PCDRS2T4?sharingId=D8894C5D4667D7F2) |
+| **Microsoft Learn: Introduction to generative AI and agents** | Large language models, prompt engineering, and AI agents | [![View Badge](https://img.shields.io/badge/VIEW_BADGE_%E2%86%97-0077FF?style=for-the-badge&logo=microsoft&logoColor=F5C518)](https://learn.microsoft.com/api/achievements/share/en-us/GreysonCox-8802/J8LVCZ4T?sharingId=D8894C5D4667D7F2) |
+| **Microsoft Learn: Introduction to AI concepts** | Core machine learning, computer vision, and AI workloads | [![View Badge](https://img.shields.io/badge/VIEW_BADGE_%E2%86%97-0077FF?style=for-the-badge&logo=microsoft&logoColor=F5C518)](https://learn.microsoft.com/api/achievements/share/en-us/GreysonCox-8802/B3SZGT7D?sharingId=D8894C5D4667D7F2) |
 
 ---
 
