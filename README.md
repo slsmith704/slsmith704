@@ -91,10 +91,14 @@ When I am not in a terminal, I am usually catching up on DC Comics, tweaking my 
 
 ## Certifications and Milestones
 
-| Credential or Milestone | Focus Area | Status |
+| Credential or Milestone | Focus Area | Verification |
 | :--- | :--- | :--- |
 | **AWS Certified Cloud Practitioner** | Cloud architecture, IAM, core AWS services, and hands-on lab work | ![Completed](https://img.shields.io/badge/MISSION_COMPLETE-0077FF?style=flat-square) |
 | **Computer Academy (ITSA)** | Networking, Windows/Linux administration, security, and server operations | ![In Progress](https://img.shields.io/badge/IN_PROGRESS-111111?style=flat-square) |
+| **Microsoft Learn: [Introduction to AI speech concepts]** | Cloud / Windows & Systems Administration | [![Verify](https://img.shields.io/badge/MS_LEARN_BADGE-0077FF?style=flat-square&logo=microsoft&logoColor=F5C518)](https://learn.microsoft.com/api/achievements/share/en-us/GreysonCox-8802/YKZ9QCGR?sharingId=D8894C5D4667D7F2) |
+| **Microsoft Learn: [Introduction to natural language processing concepts]** | Cloud / Windows & Systems Administration | [![Verify](https://img.shields.io/badge/MS_LEARN_BADGE-0077FF?style=flat-square&logo=microsoft&logoColor=F5C518)](https://learn.microsoft.com/api/achievements/share/en-us/GreysonCox-8802/PCDRS2T4?sharingId=D8894C5D4667D7F2) |
+| **Microsoft Learn: Introduction to generative AI and agents** | Cloud / Windows & Systems Administration | [![Verify](https://img.shields.io/badge/MS_LEARN_BADGE-0077FF?style=flat-square&logo=microsoft&logoColor=F5C518)](https://learn.microsoft.com/api/achievements/share/en-us/GreysonCox-8802/J8LVCZ4T?sharingId=D8894C5D4667D7F2) |
+| **Microsoft Learn: [Introduction to AI concepts]** | Cloud / Windows & Systems Administration | [![Verify](https://img.shields.io/badge/MS_LEARN_BADGE-0077FF?style=flat-square&logo=microsoft&logoColor=F5C518)](https://learn.microsoft.com/api/achievements/share/en-us/GreysonCox-8802/B3SZGT7D?sharingId=D8894C5D4667D7F2) |
 
 ---
 
